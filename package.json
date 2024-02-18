@@ -1,0 +1,15 @@
+{
+  "name": "uranus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "uranus game",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "4.5.2"
+  }
+}
