@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #121820;
+  color: #d2dde8;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+header.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #1c2833;
+  border-bottom: 3px solid #4d7a8c;
+}
+
+header.bar h1 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+header.bar .meta {
+  display: flex;
+  gap: 14px;
+  font-size: 13px;
+  color: #7e93a3;
+  font-variant-numeric: tabular-nums;
+}
+
+header.bar .meta strong {
+  color: #d2dde8;
+  font-weight: 600;
+}
+
+.stage-wrap {
+  position: relative;
+  min-height: 0;
+  background: #121820;
+}
+
+canvas#stage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+footer.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #1c2833;
+  border-top: 3px solid #4d7a8c;
+  font-size: 12px;
+  color: #7e93a3;
+}
+
+.btn {
+  appearance: none;
+  border: 2px solid #4d7a8c;
+  background: #1c2833;
+  color: #d2dde8;
+  font: inherit;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #4d7a8c;
+  color: #121820;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.overlay.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.card {
+  width: min(420px, 92vw);
+  background: #1c2833;
+  border: 3px solid #4d7a8c;
+  border-radius: 6px;
+  padding: 20px 18px;
+  box-shadow: 0 10px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #7e93a3;
+  margin-bottom: 14px;
+}
+
+.card .row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
