@@ -12,4 +12,4 @@ export default defineConfig({
     open: false
   }
 })
-void 1;
+void 5;
