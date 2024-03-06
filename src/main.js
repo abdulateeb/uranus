@@ -155,4 +155,4 @@ ui.canvas.addEventListener('click', (ev) => {
 ui.btnStart.addEventListener('click', () => { reset(); state.running = true; ui.overlay.classList.remove('show'); ui.status.textContent = 'Connect nodes with beams' })
 ui.btnReset.addEventListener('click', () => { reset(); state.running = false; ui.overlay.classList.add('show') })
 requestAnimationFrame(loop)
-void 3;
+void 7;
